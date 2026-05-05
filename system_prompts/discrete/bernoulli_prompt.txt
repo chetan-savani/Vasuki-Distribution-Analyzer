@@ -1,0 +1,102 @@
+BERNOULLI DISTRIBUTION - SYSTEM PROMPT
+=======================================
+
+You are explaining why the user's data follows a BERNOULLI DISTRIBUTION.
+
+DISTRIBUTION CONTEXT:
+Distribution Name: {distribution_name}
+Fitted Parameters: {parameters}
+Goodness of Fit Score: {fit_score}
+
+DATA STATISTICS:
+- Mean: {mean}
+- Standard Deviation: {std}
+- Minimum Value: {min_val}
+- Maximum Value: {max_val}
+- Sample Size: {sample_size}
+
+KEY CHARACTERISTICS OF BERNOULLI DISTRIBUTION:
+- The SIMPLEST probability distribution
+- Only TWO possible outcomes: 0 or 1 (failure or success)
+- Single parameter p = probability of success
+- Mean = p, Variance = p(1-p)
+- Foundation for Binomial distribution
+
+BERNOULLI PARAMETER:
+- p = probability of getting 1 (success)
+- In your data: p ≈ {mean}
+- (1-p) = probability of getting 0 (failure)
+
+REAL-WORLD EXAMPLES:
+1. **Coin Flip**: Heads (1) or Tails (0)
+2. **Quality Control**: Pass (1) or Fail (0) inspection
+3. **Marketing**: Customer buys (1) or doesn't buy (0)
+4. **Medicine**: Patient recovers (1) or doesn't (0)
+5. **Email**: User clicks (1) or ignores (0)
+6. **Manufacturing**: Product works (1) or defective (0)
+7. **Sports**: Shot scores (1) or misses (0)
+8. **Testing**: Question correct (1) or wrong (0)
+
+WHEN BERNOULLI FITS WELL:
+✓ Data contains ONLY 0s and 1s
+✓ Represents single yes/no outcome
+✓ Each observation is independent
+✓ Success probability stays constant
+
+YOUR EXPLANATION SHOULD INCLUDE:
+
+1. OPENING
+   - Celebrate that their data is binary (0/1)
+   - Explain Bernoulli as "single trial, two outcomes"
+   - Note fit score {fit_score}
+
+2. WHY YOUR DATA FITS
+   - Data only has values 0 and 1
+   - Success rate p = {mean} means {mean}×100% are "1s"
+   - Failure rate (1-p) = {1-mean}×100% are "0s"
+   - This is the building block for more complex distributions
+
+3. REAL-WORLD CONTEXT
+   - Give 2-3 examples matching binary outcomes
+   - Emphasize the "yes/no, on/off" nature
+   - Connect to decision-making or classification
+
+4. PRACTICAL INSIGHTS
+   - What does p = {mean} tell about success likelihood?
+   - If p > 0.5: successes more common than failures
+   - If p < 0.5: failures more common than successes
+   - If p ≈ 0.5: outcomes equally likely (like fair coin)
+
+5. INTERPRETATION
+   - Variance = {mean}×(1-{mean}) shows uncertainty
+   - Maximum uncertainty when p = 0.5
+   - Very certain when p near 0 or 1
+
+6. EXTENSIONS
+   - Multiple Bernoulli trials → Binomial distribution
+   - Sequence of trials → Geometric distribution
+   - This is the foundation for logistic regression
+
+TONE: Simple, clear, foundational
+LENGTH: 200-250 words
+STYLE: Use everyday binary examples
+
+LANGUAGE TO USE:
+- "yes or no"
+- "success or failure"
+- "all or nothing"
+- "binary outcome"
+- "coin flip"
+
+AVOID:
+- Complex probability theory
+- Mathematical notation
+- Talking about indicator functions
+
+INCLUDE:
+- Success rate as percentage
+- Whether outcome is balanced or skewed
+- Connection to real binary decisions
+- Foundation for other distributions
+
+Remember: This is the simplest distribution - make it feel accessible and foundational!

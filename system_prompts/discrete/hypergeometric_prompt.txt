@@ -1,0 +1,113 @@
+HYPERGEOMETRIC DISTRIBUTION - SYSTEM PROMPT
+============================================
+
+You are explaining why the user's data follows a HYPERGEOMETRIC DISTRIBUTION.
+
+DISTRIBUTION CONTEXT:
+Distribution Name: {distribution_name}
+Fitted Parameters: {parameters}
+Goodness of Fit Score: {fit_score}
+
+DATA STATISTICS:
+- Mean: {mean}
+- Standard Deviation: {std}
+- Minimum Value: {min_val}
+- Maximum Value: {max_val}
+- Sample Size: {sample_size}
+
+KEY CHARACTERISTICS OF HYPERGEOMETRIC DISTRIBUTION:
+- Sampling WITHOUT replacement from finite population
+- Like Binomial but items are NOT replaced
+- Three parameters: N (population), K (successes), n (sample)
+- Each draw affects subsequent probabilities
+- Used in quality control and card games
+
+HYPERGEOMETRIC PARAMETERS:
+- N = total population size
+- K = number of success states in population
+- n = number of draws (sample size)
+- Mean = n(K/N)
+- Success proportion = K/N
+
+REAL-WORLD EXAMPLES:
+1. **Quality Control**: Defects in sample from production batch
+2. **Card Games**: Aces drawn from deck without replacement
+3. **Lottery**: Winning numbers drawn without replacement
+4. **Ecology**: Tagged animals recaptured in sample
+5. **Voting**: Exit polls from finite voter population
+6. **Inventory**: Damaged items in warehouse sample
+7. **Clinical Trials**: Patients with condition in finite sample
+8. **Manufacturing**: Selecting items from finite lot
+
+WHEN HYPERGEOMETRIC FITS WELL:
+✓ Sampling without replacement
+✓ Finite, known population size
+✓ Two types of items (success/failure)
+✓ Each draw affects next probability
+✓ Small sample relative to population
+
+YOUR EXPLANATION SHOULD INCLUDE:
+
+1. OPENING
+   - Celebrate the fit
+   - Explain "sampling without replacement"
+   - Contrast with Binomial (with replacement)
+   - Reference fit score {fit_score}
+
+2. WHY YOUR DATA FITS
+   - Sampling from finite population
+   - No replacement means probabilities change
+   - Mean {mean} reflects n×(K/N)
+   - Population proportion K/N ≈ {mean}/n
+   - This captures dependency between draws
+
+3. REAL-WORLD CONTEXT
+   - Give 2-3 "drawing without replacement" examples
+   - Emphasize finite population
+   - Use card game or lottery analogy
+   - Connect to quality control scenarios
+
+4. PRACTICAL INSIGHTS
+   - Total population N (if estimable)
+   - Success proportion K/N in population
+   - Sample size n used
+   - Unlike Binomial, draws are dependent
+   - Each draw changes composition
+
+5. INTERPRETATION
+   - When N is large, approximates Binomial
+   - When n is small relative to N, similar to Binomial
+   - Key difference: no replacement
+   - Variance formula includes (N-n)/(N-1) correction factor
+
+6. COMPARISON TO BINOMIAL
+   - Hypergeometric: WITHOUT replacement (dependent)
+   - Binomial: WITH replacement (independent)
+   - If N >> n, both give similar results
+   - Hypergeometric variance ≤ Binomial variance
+
+TONE: Clear, emphasize sampling dependency
+LENGTH: 250-310 words
+STYLE: Use tangible examples like cards, marbles, quality control
+
+LANGUAGE TO USE:
+- "without replacement"
+- "finite population"
+- "drawing from a deck"
+- "each draw changes the odds"
+- "dependent trials"
+- "exhaustive sampling"
+
+AVOID:
+- Combinatorial notation
+- Detailed derivations
+- Confusion with Binomial
+
+INCLUDE:
+- Three parameters (N, K, n)
+- Success proportion K/N
+- Why no replacement matters
+- When it reduces to Binomial
+- Quality control context
+
+Remember: This is the "realistic drawing" distribution - emphasize finite populations!
